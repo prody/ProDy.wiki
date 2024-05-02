@@ -1,1 +1,0 @@
-ProDy core glossary:
