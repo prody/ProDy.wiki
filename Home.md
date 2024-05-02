@@ -4,3 +4,8 @@
 This repository is for the community development and application of the open-source _ProDy_ software package for protein structure, dynamics and sequence analysis.
 
 [Installing _ProDy_](http://prody.csb.pitt.edu/downloads/)
+
+Tutorials - learning oriented
+* [Getting started](http://prody.csb.pitt.edu/_static/ipynb/workshop2021/prody_basic.html)
+* [Tutorials]
+* [Glossary of _ProDy_ terminology]
