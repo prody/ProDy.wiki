@@ -3,7 +3,7 @@ This page provides you a simpler explanation/reminder for the terminology common
 | ProDy Terminology | Description |
 | --- | --- |
 | **Elastic Network Model (ENM)** | The ENM represents a given protein or a protein complex by a network of nodes (or to say, beads) connected by elastic springs. For example, if a protein is composed of _N_ residues, the ENM represents this protein as an elastic network composed of _N_ nodes, positioned at α-carbon of each residue, and elastic spring of uniform force constant connecting residue pairs within a cutoff distance.|
-| Gaussian Network Model (GNM) | GNM description | 
-| Anisotropic Network Model (ANM) | ANM description |
-| Kirchhoff | Description |
-| Hessian | Description | 
+| **Gaussian Network Model (GNM)** | GNM description | 
+| **Anisotropic Network Model (ANM)** | ANM description |
+| **Kirchhoff** | Description |
+| **Hessian** | Description | 
