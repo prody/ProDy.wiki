@@ -7,5 +7,5 @@ This repository is for the community development and application of the open-sou
 
 Tutorials - learning oriented
 * [Getting started](http://prody.csb.pitt.edu/_static/ipynb/workshop2021/prody_basic.html)
-* [Tutorials]
+* [[Tutorials]]
 * [[Glossary of ProDy terminology]]
