@@ -7,3 +7,8 @@ This page provides you a simpler explanation/reminder for the terminology common
 | **Anisotropic Network Model (ANM)** | ANM description |
 | **Kirchhoff Matrix** | Kirchhoff matrix, $\Gamma$, (an _NxN_ matrix) defines the connectivity of the GNM. |
 | **Hessian Matrix** | Hessian matrix (a _3Nx3N_ matrix) defines the connectivity of the ANM. | 
+
+# ProDy Terminology (additional)
+| ProDy Terminology (additional) | Description |
+| --- | --- |
+| **Essential Site Scanning Analysis (ESSA)** | ESSA identifies the residues whose perturbation upon ligand binding would cause a significant change in the frequency dispersion of global modes. These residues are called essential residues, as they play a dominant role in controlling the proteins’ essential dynamics. Perturbations are serially made on each residue via insertion of new nodes located at the heavy atoms of their sidechains for mimicking the crowding/constraints in their local environment imparted by ligand binding. The mean shift (usually increase) induced in the frequency of the softest modes is used as a measure of essentiality. Essential residues may include those participating in allosteric and orthosteric sites, as well as those modulating global hinge bending movements. |
