@@ -20,7 +20,7 @@ confProDy(auto_secondary=True)
     @> ProDy is configured: auto_secondary=True
 
 
-# Generation of ESSA profile
+## Generation of ESSA profile
 
 First, we need to parse the structure on which we want to perform ESSA.
 
@@ -148,7 +148,7 @@ essa.writeESSAZscoresToPDB()
 # !vmd
 ```
 
-# Prediction of allosteric pockets
+## Prediction of allosteric pockets
 
 Allosteric pocket prediction requires Fpocket 3.0 and Pandas installed in your system. The first step is the pocket hunting, which is automatically carried out in the background, by calling `scanPockets()`. This method parses the pocket features provided by Fpocket, and all identified pockets are stored in a folder ending with **_out** in the current working directory. Additionally, maximum/median ESSA scores are assigned to each pocket based on the ESSA scores of the residues forming it.
 
