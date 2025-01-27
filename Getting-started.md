@@ -1,6 +1,6 @@
 <img src="http://prody.csb.pitt.edu/_static/ubiquitin.png" align="left" width="55" height="55"> <h1>Prody Basics</h1>
 
-This tutorial aims to teach basic data structures and functions in ProDy. 
+This tutorial aims to teach basic data structures and functions in ProDy.
 
 First, we need to import required packages:
 
