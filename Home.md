@@ -6,6 +6,6 @@ This repository is for the community development and application of the open-sou
 [Installing _ProDy_](http://prody.csb.pitt.edu/downloads/)
 
 Tutorials - learning oriented
-* [Getting started](http://prody.csb.pitt.edu/_static/ipynb/workshop2021/prody_basic.html)
+* [[Getting started]]
 * [[Tutorials]]
 * [[Glossary of ProDy terminology]]
