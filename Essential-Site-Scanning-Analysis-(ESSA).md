@@ -333,8 +333,3 @@ essa.savePocketZscores()
 ```python
 essa.writePocketRanksToCSV()
 ```
-
-
-```python
-
-```
