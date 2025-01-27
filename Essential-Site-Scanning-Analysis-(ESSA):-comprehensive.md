@@ -1,5 +1,3 @@
-# <center>Essential Site Scanning Analysis Tutorial</center>
-
 This tutorial demonstrates how to use ESSA for determining the essential sites that would significantly alter the global/functional dynamics of a protein upon ligand binding. ESSA emulates ligand binding by increasing the node density around each scanned residue. This is achieved by adding extra nodes at the positions of the specific residue’s heavy atoms (other than the C-alpha atoms that define the reference network in GNM or ANM).
 
 Let's import all the required packages!
