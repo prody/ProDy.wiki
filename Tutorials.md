@@ -4,6 +4,6 @@
 * [[Essential Site Scanning Analysis (ESSA): comprehensive]]
 
 # Python codes:
-* [[Gaussian Network Model (GNM): quick start]]
+* [Gaussian Network Model (GNM): quick start](https://github.com/xbogetti/ProDy_tutorials/blob/main/ProDy_GNM/prody_gnm_quick_start.py)
 * [[Anisotropic Network Model (ANM): quick start]]
-* [[Essential Site Scanning Analysis (ESSA): quick start]]
+* [Essential Site Scanning Analysis (ESSA): quick start](https://github.com/xbogetti/ProDy_tutorials/blob/main/ProDy_ESSA/prody_essa_quick_start.py)
