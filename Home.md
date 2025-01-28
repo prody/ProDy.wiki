@@ -8,4 +8,4 @@ This repository is for the community development and application of the open-sou
 Tutorials - learning oriented
 * [Getting started - _ProDy_ basics](https://github.com/xbogetti/ProDy_tutorials/tree/main/ProDy_basic)
 * [[Tutorials]]
-* [[Glossary of _ProDy_ terminology]]
+* [[Glossary of ProDy terminology]]
