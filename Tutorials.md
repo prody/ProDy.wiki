@@ -1,4 +1,5 @@
 # Notebooks:
+* [Getting started - _ProDy_ basics](https://github.com/xbogetti/ProDy_tutorials/tree/main/ProDy_basic)
 * [[Gaussian Network Model (GNM): comprehensive]]
 * [[Anisotropic Network Model (ANM): comprehensive]]
 * [Essential Site Scanning Analysis (ESSA): comprehensive](https://github.com/xbogetti/ProDy_tutorials/blob/main/ProDy_ESSA)
