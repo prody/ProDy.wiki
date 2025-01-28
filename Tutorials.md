@@ -1,7 +1,7 @@
 # Notebooks:
 * [[Gaussian Network Model (GNM): comprehensive]]
 * [[Anisotropic Network Model (ANM): comprehensive]]
-* [[Essential Site Scanning Analysis (ESSA): comprehensive]]
+* [Essential Site Scanning Analysis (ESSA): comprehensive](https://github.com/xbogetti/ProDy_tutorials/tree/main/ProDy_ESSA)
 
 # Python codes:
 * [Gaussian Network Model (GNM): quick start](https://github.com/xbogetti/ProDy_tutorials/blob/main/ProDy_GNM/prody_gnm_quick_start.py)
