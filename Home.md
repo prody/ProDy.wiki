@@ -10,4 +10,5 @@ This section provides a comprehensive set of notebooks and python codes, which a
 If you are a new _ProDy_ user, please refer to the first tutorial (Getting started - _ProDy_ basics) listed below to learn some basic _ProDy_ functions.
 * [Getting started - _ProDy_ basics](https://github.com/xbogetti/ProDy_tutorials/tree/main/ProDy_basic)
 * [[Tutorials]]
+* [[Guide for Developers]]
 * [[Glossary of ProDy terminology]]
