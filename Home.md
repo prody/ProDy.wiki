@@ -3,8 +3,8 @@
 
 This repository is for the community development and application of the open-source _ProDy_ software package for protein structure, dynamics and sequence analysis.
 
-Currently, _ProDy_ can be installed through pip. Please follow the instruction below.
-[[Installing _ProDy_]]
+Currently, _ProDy_ can be installed through pip. Please follow the instructions below.
+* [[Installing ProDy using pip isntall]]
 
 Tutorials - learning oriented:
 This section provides a comprehensive set of notebooks and python codes, which aims to provide the foundation to new users and experienced users to use _ProDy_ for structural analysis and performing Elastic Network Modeling analysis. We will keep updating and expanding the current notebooks/python scripts to cover more applications of _ProDy_ packages such as druggability simulations, evolutionary analysis, hybrid simulations such as ClustENMD, AdaptiveANM, etc.
