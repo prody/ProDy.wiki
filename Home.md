@@ -3,7 +3,7 @@
 
 This repository is for the community development and application of the open-source _ProDy_ software package for protein structure, dynamics and sequence analysis.
 
-Currently, _ProDy_ can be installed through pip. Please follow the instructions below.
+Currently, _ProDy_ can be installed through pip install. Please follow the instructions below.
 * [[Installing ProDy using pip isntall]]
 
 Tutorials - learning oriented:
