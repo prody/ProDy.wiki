@@ -8,7 +8,7 @@ For example, you may want to create a folder called "Apps", install and manage a
 
 **Step 2.** Make sure you have the pypi API key ready (or paste the pypi API key into your ~/.pypirc)
 
-**Step 3.**. We suggest you to create a new conda environment, activate this new conda environment, such that _ProDy_ installation does not change/overwrite your other conda environment. After this, you may type: <br />
+**Step 3.** We suggest you to create a new conda environment, activate this new conda environment, such that _ProDy_ installation does not change/overwrite your other conda environment. After this, you may type: <br />
 `pip install build twine auditwheel patchelf`
 
 **Step 4.** Make sure you are in the ProDy directory from git clone. Type in the terminal: <br />
