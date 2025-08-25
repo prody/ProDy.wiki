@@ -1,5 +1,5 @@
 # Conda Releases
-## Background
+
 ## Instructions
 **Step 1.** On your own fork of prody/prody-feedstock, make a branch and edit main.yml to point to the new tag.<br />
 
