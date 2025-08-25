@@ -12,4 +12,6 @@ If you are a new _ProDy_ user, please refer to the first tutorial (Getting start
 * [Getting started - _ProDy_ basics](https://github.com/xbogetti/ProDy_tutorials/tree/main/ProDy_basic)
 * [[Tutorials]]
 * [[Guide for Developers]]
+<br />
+Here, we summarize ProDy terminology to refresh your memory and to serve as a quick introduction of key words/concepts often referred to when using ProDy to process and analyze data.<br />
 * [[Glossary of ProDy terminology]]
